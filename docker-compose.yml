@@ -1,0 +1,36 @@
+version: '3.4'
+
+services:
+  todolistproject:
+    build:
+      context: ./ToDoListProject
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+      - "8081:8081"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=ToDoListDb;User Id=sa;Password=Password12345!;TrustServerCertificate=True;
+    depends_on:
+      - sqlserver
+    networks:
+      - todolistnetwork
+    restart: on-failure
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      SA_PASSWORD: "Password12345!"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlvolume:/var/opt/mssql
+    networks:
+      - todolistnetwork
+
+networks:
+  todolistnetwork:
+
+volumes:
+  sqlvolume:

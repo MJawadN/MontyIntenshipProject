@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "1dv9xsij3Z0=",
+  "dgSpecHash": "MIrU9/f0sq4=",
   "success": true,
   "projectFilePath": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.Tests\\ToDoListProject.Tests.csproj",
   "expectedPackageFiles": [
@@ -49,6 +49,7 @@
     "C:\\Users\\mohamad.nassereddine\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
     "C:\\Users\\mohamad.nassereddine\\.nuget\\packages\\microsoft.testplatform.objectmodel\\17.14.1\\microsoft.testplatform.objectmodel.17.14.1.nupkg.sha512",
     "C:\\Users\\mohamad.nassereddine\\.nuget\\packages\\microsoft.testplatform.testhost\\17.14.1\\microsoft.testplatform.testhost.17.14.1.nupkg.sha512",
+    "C:\\Users\\mohamad.nassereddine\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
     "C:\\Users\\mohamad.nassereddine\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
     "C:\\Users\\mohamad.nassereddine\\.nuget\\packages\\moq\\4.20.72\\moq.4.20.72.nupkg.sha512",
     "C:\\Users\\mohamad.nassereddine\\.nuget\\packages\\moq.entityframeworkcore\\9.0.0.5\\moq.entityframeworkcore.9.0.0.5.nupkg.sha512",

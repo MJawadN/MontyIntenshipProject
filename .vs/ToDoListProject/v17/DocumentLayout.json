@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\mohamad.nassereddine\\source\\c# fundemantals projets\\webapi\\todolist\\todolistproject\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|c:\\users\\mohamad.nassereddine\\source\\c# fundemantals projets\\webapi\\todolist\\todolistproject\\todolistproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|solutionrelative:todolistproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|c:\\users\\mohamad.nassereddine\\source\\c# fundemantals projets\\webapi\\todolist\\todolistproject\\todolistproject\\data\\todolistcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|solutionrelative:todolistproject\\data\\todolistcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|c:\\users\\mohamad.nassereddine\\source\\c# fundemantals projets\\webapi\\todolist\\todolistproject\\todolistproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|solutionrelative:todolistproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|c:\\users\\mohamad.nassereddine\\source\\c# fundemantals projets\\webapi\\todolist\\todolistproject\\todolistproject\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{13D74CAE-919C-4E81-9D52-CA7F76F85451}|ToDoListProject\\ToDoListProject.csproj|solutionrelative:todolistproject\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -38,60 +54,104 @@
       "DocumentGroups": [
         {
           "DockedWidth": 300,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ToDoListContext.cs",
+              "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\Data\\ToDoListContext.cs",
+              "RelativeDocumentMoniker": "ToDoListProject\\Data\\ToDoListContext.cs",
+              "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\Data\\ToDoListContext.cs",
+              "RelativeToolTip": "ToDoListProject\\Data\\ToDoListContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:22:09.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\Program.cs",
+              "RelativeDocumentMoniker": "ToDoListProject\\Program.cs",
+              "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\Program.cs",
+              "RelativeToolTip": "ToDoListProject\\Program.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAUwIgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:10:31.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\appsettings.json",
+              "RelativeDocumentMoniker": "ToDoListProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\appsettings.json",
+              "RelativeToolTip": "ToDoListProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-28T12:07:46.68Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-08-28T11:57:22.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Dockerfile",
               "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\Dockerfile",
               "RelativeDocumentMoniker": "ToDoListProject\\Dockerfile",
               "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\Dockerfile",
               "RelativeToolTip": "ToDoListProject\\Dockerfile",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-08-26T11:40:58.278Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "ToDoListControllerTest.cs",
               "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.IntegrationTests\\ControllerTests\\ToDoListControllerTest.cs",
               "RelativeDocumentMoniker": "ToDoListProject.IntegrationTests\\ControllerTests\\ToDoListControllerTest.cs",
               "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.IntegrationTests\\ControllerTests\\ToDoListControllerTest.cs",
               "RelativeToolTip": "ToDoListProject.IntegrationTests\\ControllerTests\\ToDoListControllerTest.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAYwC4AAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCQAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-26T07:19:52.331Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ToDoListServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.Tests\\ToDoListServiceTests.cs",
-              "RelativeDocumentMoniker": "ToDoListProject.Tests\\ToDoListServiceTests.cs",
-              "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.Tests\\ToDoListServiceTests.cs",
-              "RelativeToolTip": "ToDoListProject.Tests\\ToDoListServiceTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T07:42:31.435Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "CustomWebApplicationFactory.cs",
               "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.IntegrationTests\\ControllerTests\\CustomWebApplicationFactory.cs",
               "RelativeDocumentMoniker": "ToDoListProject.IntegrationTests\\ControllerTests\\CustomWebApplicationFactory.cs",
               "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.IntegrationTests\\ControllerTests\\CustomWebApplicationFactory.cs",
               "RelativeToolTip": "ToDoListProject.IntegrationTests\\ControllerTests\\CustomWebApplicationFactory.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAA4AAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-26T07:20:53.096Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "SubTaskServiceTests.cs",
               "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.Tests\\SubTaskServiceTests.cs",
               "RelativeDocumentMoniker": "ToDoListProject.Tests\\SubTaskServiceTests.cs",
@@ -103,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "AuthServiceTests.cs",
               "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.Tests\\AuthServiceTests.cs",
               "RelativeDocumentMoniker": "ToDoListProject.Tests\\AuthServiceTests.cs",
@@ -115,15 +175,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "ToDoListProject.csproj",
               "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\ToDoListProject.csproj",
               "RelativeDocumentMoniker": "ToDoListProject\\ToDoListProject.csproj",
               "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject\\ToDoListProject.csproj",
               "RelativeToolTip": "ToDoListProject\\ToDoListProject.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2025-08-26T07:41:15.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ToDoListServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.Tests\\ToDoListServiceTests.cs",
+              "RelativeDocumentMoniker": "ToDoListProject.Tests\\ToDoListServiceTests.cs",
+              "ToolTip": "C:\\Users\\mohamad.nassereddine\\source\\C# fundemantals projets\\WebAPI\\ToDoList\\ToDoListProject\\ToDoListProject.Tests\\ToDoListServiceTests.cs",
+              "RelativeToolTip": "ToDoListProject.Tests\\ToDoListServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T07:42:31.435Z"
             }
           ]
         }

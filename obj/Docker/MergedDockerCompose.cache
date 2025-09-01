@@ -1,0 +1,19 @@
+name: dockercompose10865255911330902293
+services:
+  todolistproject:
+    build:
+      context: C:\Users\mohamad.nassereddine\source\C# fundemantals projets\WebAPI\ToDoList\ToDoListProject
+      dockerfile: ToDoListProject/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+    image: todolistproject
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+networks:
+  default:
+    name: dockercompose10865255911330902293_default

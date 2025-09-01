@@ -67,8 +67,12 @@ public class Program
             });
 
 
-        builder.Services.AddDbContext<ToDoListContext>(options
-            => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+        builder.Services.AddDbContext<ToDoListContext>(options =>
+            options.UseSqlServer(
+                builder.Configuration.GetConnectionString("DefaultConnection"),
+                sqlOptions => sqlOptions.EnableRetryOnFailure()
+            )
+        );
 
         builder.Services.AddAutoMapper(typeof(Program).Assembly);
 
@@ -126,6 +130,12 @@ public class Program
         app.UseAuthorization();
 
         app.MapControllers();
+
+        using (var scope = app.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<ToDoListContext>();
+            db.Database.Migrate();
+        }
 
         app.Run();
     }
